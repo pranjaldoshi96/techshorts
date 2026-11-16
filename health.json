@@ -1,0 +1,2478 @@
+{
+ "generatedAt": "2026-12-19T11:07:36Z",
+ "sources": [
+  {
+   "id": "techcrunch",
+   "name": "TechCrunch",
+   "tier": 1,
+   "configuredTier": 1,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "techcrunch_ai",
+   "name": "TechCrunch AI",
+   "tier": 1,
+   "configuredTier": 1,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "verge",
+   "name": "The Verge",
+   "tier": 1,
+   "configuredTier": 1,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "cnbc",
+   "name": "CNBC Tech",
+   "tier": 2,
+   "configuredTier": 1,
+   "lastStatus": 403,
+   "lastError": "HTTP 403",
+   "lastOkAt": "2026-11-19T21:29:34Z",
+   "consecutiveFailures": 1412,
+   "checkOk": false,
+   "checkDetail": "HTTP 403"
+  },
+  {
+   "id": "cnbc_top",
+   "name": "CNBC",
+   "tier": 2,
+   "configuredTier": 1,
+   "lastStatus": 403,
+   "lastError": "HTTP 403",
+   "lastOkAt": "2026-11-19T21:29:34Z",
+   "consecutiveFailures": 1412,
+   "checkOk": false,
+   "checkDetail": "HTTP 403"
+  },
+  {
+   "id": "bbc",
+   "name": "BBC Technology",
+   "tier": 1,
+   "configuredTier": 1,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "bbc_business",
+   "name": "BBC Business",
+   "tier": 1,
+   "configuredTier": 1,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "nyt",
+   "name": "New York Times",
+   "tier": 1,
+   "configuredTier": 1,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "nyt_business",
+   "name": "New York Times Business",
+   "tier": 1,
+   "configuredTier": 1,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "guardian",
+   "name": "The Guardian",
+   "tier": 1,
+   "configuredTier": 1,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "bloomberg",
+   "name": "Bloomberg",
+   "tier": 1,
+   "configuredTier": 1,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "wsj",
+   "name": "Wall Street Journal",
+   "tier": 1,
+   "configuredTier": 1,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "ft",
+   "name": "Financial Times",
+   "tier": 1,
+   "configuredTier": 1,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "the_information",
+   "name": "The Information",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "ars",
+   "name": "Ars Technica",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "wired",
+   "name": "Wired",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "engadget",
+   "name": "Engadget",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "decoder",
+   "name": "The Decoder",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "mittr_ai",
+   "name": "MIT Tech Review",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "semafor",
+   "name": "Semafor Tech",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "404media",
+   "name": "404 Media",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "platformer",
+   "name": "Platformer",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "register",
+   "name": "The Register",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "thenextweb",
+   "name": "The Next Web",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "restofworld",
+   "name": "Rest of World",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "tomshardware",
+   "name": "Tom's Hardware",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "ieee",
+   "name": "IEEE Spectrum",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "businessinsider",
+   "name": "Business Insider",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "fortune",
+   "name": "Fortune",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "axios",
+   "name": "Axios",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "nypost_tech",
+   "name": "New York Post",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "nypost_business",
+   "name": "New York Post Business",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "futurism",
+   "name": "Futurism",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "gizmodo",
+   "name": "Gizmodo",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "fastcompany",
+   "name": "Fast Company",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "variety",
+   "name": "Variety",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "torrentfreak",
+   "name": "TorrentFreak",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "9to5mac",
+   "name": "9to5Mac",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "9to5google",
+   "name": "9to5Google",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "macrumors",
+   "name": "MacRumors",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "electrek",
+   "name": "Electrek",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "teslarati",
+   "name": "Teslarati",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "spacenews",
+   "name": "SpaceNews",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "spaceflightnow",
+   "name": "Spaceflight Now",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "ign",
+   "name": "IGN",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "eurogamer",
+   "name": "Eurogamer",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "kotaku",
+   "name": "Kotaku",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "coindesk",
+   "name": "CoinDesk",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 429,
+   "lastError": "HTTP 429",
+   "lastOkAt": "2026-12-07T04:01:31Z",
+   "consecutiveFailures": 589,
+   "checkOk": false,
+   "checkDetail": "HTTP 429"
+  },
+  {
+   "id": "theblock",
+   "name": "The Block",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "decrypt",
+   "name": "Decrypt",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "newscientist",
+   "name": "New Scientist",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "bleeping",
+   "name": "BleepingComputer",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "thehackernews",
+   "name": "The Hacker News",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "therecord",
+   "name": "The Record",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "krebs",
+   "name": "Krebs on Security",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "sec_press",
+   "name": "SEC",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "doj_press",
+   "name": "US Justice Department",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "ettech",
+   "name": "ET Tech",
+   "tier": 1,
+   "configuredTier": 1,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "et_startups",
+   "name": "ET Startups",
+   "tier": 1,
+   "configuredTier": 1,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "et_funding",
+   "name": "ET Funding",
+   "tier": 1,
+   "configuredTier": 1,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "inc42",
+   "name": "Inc42",
+   "tier": 1,
+   "configuredTier": 1,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "yourstory",
+   "name": "YourStory",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "entrackr",
+   "name": "Entrackr",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "medianama",
+   "name": "MediaNama",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "livemint_tech",
+   "name": "Mint",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "livemint_companies",
+   "name": "Mint Companies",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "indianexpress",
+   "name": "Indian Express",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "hindu_tech",
+   "name": "The Hindu",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "ht_tech",
+   "name": "Hindustan Times",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "indiatoday_tech",
+   "name": "India Today",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "aim",
+   "name": "Analytics India Magazine",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "crunchbase",
+   "name": "Crunchbase News",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "sifted",
+   "name": "Sifted",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "techeu",
+   "name": "Tech.eu",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "eustartups",
+   "name": "EU-Startups",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "geekwire",
+   "name": "GeekWire",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "siliconangle",
+   "name": "SiliconANGLE",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "tc_startups",
+   "name": "TechCrunch Startups",
+   "tier": 1,
+   "configuredTier": 1,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "e27",
+   "name": "e27",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 403,
+   "lastError": "HTTP 403",
+   "lastOkAt": "2026-11-20T04:25:03Z",
+   "consecutiveFailures": 1397,
+   "checkOk": false,
+   "checkDetail": "HTTP 403"
+  },
+  {
+   "id": "betakit",
+   "name": "BetaKit",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "pymnts",
+   "name": "PYMNTS",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "livemint_ai",
+   "name": "Mint AI",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "newcomer",
+   "name": "Newcomer",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "infoq",
+   "name": "InfoQ",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "thenewstack",
+   "name": "The New Stack",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "devclass",
+   "name": "DevClass",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "lwn",
+   "name": "LWN",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "phoronix",
+   "name": "Phoronix",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "stackoverflow",
+   "name": "Stack Overflow Blog",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "github_changelog",
+   "name": "GitHub Changelog",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "rust_blog",
+   "name": "Rust Blog",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "go_blog",
+   "name": "Go Blog",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "python_insider",
+   "name": "Python Insider",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "infoworld",
+   "name": "InfoWorld",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "sdtimes",
+   "name": "SD Times",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "jetbrains",
+   "name": "JetBrains Blog",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "socket",
+   "name": "Socket",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "aws_news",
+   "name": "AWS News Blog",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "ms_devblogs",
+   "name": "Microsoft DevBlogs",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "k8s",
+   "name": "Kubernetes Blog",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "google_ai",
+   "name": "Google AI",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "deepmind",
+   "name": "Google DeepMind",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "anthropic",
+   "name": "Anthropic",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "huggingface",
+   "name": "Hugging Face",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "github",
+   "name": "GitHub Blog",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "cloudflare",
+   "name": "Cloudflare",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "nvidia_blog",
+   "name": "Nvidia Blog",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "mistral",
+   "name": "Mistral AI",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "stratechery",
+   "name": "Stratechery",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "simonw",
+   "name": "Simon Willison",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "pragmatic",
+   "name": "Pragmatic Engineer",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "lenny",
+   "name": "Lenny's Newsletter",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "latent_space",
+   "name": "Latent Space",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "fowler",
+   "name": "Martin Fowler",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "jvns",
+   "name": "Julia Evans",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "bigtechnology",
+   "name": "Big Technology",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "oneusefulthing",
+   "name": "One Useful Thing",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "understandingai",
+   "name": "Understanding AI",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "garymarcus",
+   "name": "Gary Marcus",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "exponentialview",
+   "name": "Exponential View",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "theatlantic",
+   "name": "The Atlantic",
+   "tier": 2,
+   "configuredTier": 2,
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "techmeme",
+   "name": "Techmeme",
+   "tier": "signal",
+   "configuredTier": "signal",
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "mediagazer",
+   "name": "Mediagazer",
+   "tier": "signal",
+   "configuredTier": "signal",
+   "lastStatus": 304,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "hn",
+   "name": "Hacker News",
+   "tier": "signal",
+   "configuredTier": "signal",
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "hn_100",
+   "name": "Hacker News",
+   "tier": "signal",
+   "configuredTier": "signal",
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:06:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  },
+  {
+   "id": "reddit_technology",
+   "name": "Reddit",
+   "tier": "signal",
+   "configuredTier": "signal",
+   "lastStatus": 404,
+   "lastError": "HTTP 404",
+   "lastOkAt": "2026-11-17T17:50:20Z",
+   "consecutiveFailures": 1512,
+   "checkOk": false,
+   "checkDetail": "HTTP 404"
+  },
+  {
+   "id": "lobsters",
+   "name": "Lobsters",
+   "tier": "signal",
+   "configuredTier": "signal",
+   "lastStatus": 200,
+   "lastError": null,
+   "lastOkAt": "2026-12-19T11:01:31Z",
+   "consecutiveFailures": 0,
+   "checkOk": true,
+   "checkDetail": null
+  }
+ ],
+ "sourceCheck": {
+  "failed": [
+   "cnbc",
+   "cnbc_top",
+   "coindesk",
+   "e27",
+   "reddit_technology"
+  ]
+ },
+ "polls1h": {
+  "200": 589,
+  "304": 804,
+  "403": 6,
+  "404": 2,
+  "429": 2
+ },
+ "prefilter": {
+  "window": "24h",
+  "total": 245,
+  "byRule": {
+   "triage_offtopic": 109,
+   "triage_dull": 42,
+   "triage_shopping": 30,
+   "source_tags": 11,
+   "title_question": 10,
+   "title_review": 8,
+   "v1_title": 6,
+   "url_roundup": 6,
+   "title_shopping": 6,
+   "title_roundup": 6,
+   "v1_path": 3,
+   "url_shopping": 2,
+   "url_review": 2,
+   "title_podcast": 2,
+   "title_digest": 2
+  }
+ },
+ "items": {
+  "dropped": 15535,
+  "held": 212,
+  "new": 1813,
+  "seen": 1806,
+  "signal": 4857,
+  "stale": 2379,
+  "written": 17825
+ },
+ "llm": {
+  "window": "24h",
+  "calls": 12106,
+  "byKind": {
+   "screen": 125,
+   "triage": 417,
+   "write": 5291,
+   "entail": 1689,
+   "cluster": 1789,
+   "rewrite": 2052,
+   "brief": 743
+  },
+  "byModel": {
+   "hub:gcp/google/gemini-3.8-flash": 1686,
+   "hub:openai/openai/gpt-6.1-sol": 4679,
+   "hub:gcp/google/gemini-4-argon": 901,
+   "nvidia:nvidia/nemotron-3-ultra-550b-a55b": 3367,
+   "nvidia:nvidia/nemotron-3.5-lightning-30b-a3b": 1473
+  },
+  "http429": 1928,
+  "errors": 7328,
+  "p50ms": 3739,
+  "p95ms": 15386,
+  "tokens": {
+   "prompt": 10731189,
+   "completion": 811635
+  }
+ },
+ "validation": {
+  "window": "24h",
+  "passed": 201,
+  "failed": 0,
+  "thin": 352,
+  "llmErrors": 0,
+  "passRate": 1.0,
+  "eventualPassRate": 1.0,
+  "retries": {
+   "passed": 0,
+   "failed": 0
+  },
+  "skipReasons": {
+   "no_text": 352,
+   "tense_drift": 23,
+   "ungrounded": 35,
+   "format": 44,
+   "hedge_dropped": 18,
+   "too_short": 34,
+   "entail_fail": 18,
+   "speculation": 1
+  }
+ },
+ "events": {
+  "window": "24h",
+  "live": 228,
+  "multiPublisher": 63,
+  "merged": 4,
+  "aliases": 848,
+  "unclustered": 11
+ },
+ "importance": {
+  "window": "24h",
+  "rawItems": {
+   "1": 1,
+   "2": 2,
+   "3": 4,
+   "4": 21,
+   "5": 60,
+   "6": 62,
+   "7": 40,
+   "8": 11,
+   "9": 0,
+   "10": 0
+  },
+  "clampedEvents": {
+   "1": 1,
+   "2": 2,
+   "3": 5,
+   "4": 28,
+   "5": 70,
+   "6": 72,
+   "7": 44,
+   "8": 6,
+   "9": 0,
+   "10": 0
+  },
+  "stories": 162,
+  "rawShareAtLeast8": 0.049,
+  "itemShareAtLeast8": 0.055
+ },
+ "spice": {
+  "window": "24h",
+  "items": {
+   "1": 1,
+   "2": 6,
+   "3": 18,
+   "4": 50,
+   "5": 68,
+   "6": 23,
+   "7": 24,
+   "8": 10,
+   "9": 1,
+   "10": 0
+  },
+  "events": {
+   "1": 1,
+   "2": 7,
+   "3": 34,
+   "4": 53,
+   "5": 67,
+   "6": 24,
+   "7": 30,
+   "8": 10,
+   "9": 2,
+   "10": 0
+  },
+  "itemMedian": 5,
+  "itemShareAtLeast7": 0.174,
+  "itemShareAtMost2": 0.035,
+  "edition": {
+   "cards": 166,
+   "median": 5.0,
+   "atLeast7": 48,
+   "histogram": {
+    "1": 0,
+    "2": 0,
+    "3": 10,
+    "4": 27,
+    "5": 58,
+    "6": 23,
+    "7": 34,
+    "8": 12,
+    "9": 2,
+    "10": 0
+   },
+   "topMedian": 6.0
+  },
+  "notifications": [
+   {
+    "eventId": "ev_1f345144a9",
+    "score": 0.7356,
+    "spice": 8,
+    "importance": 7,
+    "publishers": 7,
+    "onTechmeme": true,
+    "hnPoints": 105,
+    "onReddit": false,
+    "type": "news",
+    "ageH": 6.8,
+    "title": "Neel Nanda resigns over AI safety fears",
+    "body": "Google researcher Neel Nanda quits to join METR, warns AI development outpaces safety research.",
+    "headline": "Google researcher Neel Nanda resigns to join METR, warns of AI Chernobyl",
+    "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+   },
+   {
+    "eventId": "ev_5b0b11ee51",
+    "score": 0.6962,
+    "spice": 9,
+    "importance": 8,
+    "publishers": 2,
+    "onTechmeme": true,
+    "hnPoints": 0,
+    "onReddit": false,
+    "type": "security_incident",
+    "ageH": 7.7,
+    "title": "Binance $6.3B hack: North Korea front",
+    "body": "FBI says a fake startup called CITA Lab tricked a Binance engineer to pull off the biggest crypto heist ever.",
+    "headline": "FBI names CITA Lab as North Korea front behind record Binance heist",
+    "url": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html"
+   },
+   {
+    "eventId": "ev_9149ceed9b",
+    "score": 0.443,
+    "spice": 8,
+    "importance": 7,
+    "publishers": 2,
+    "onTechmeme": true,
+    "hnPoints": 0,
+    "onReddit": false,
+    "type": "news",
+    "ageH": 11.6,
+    "title": "FAA AI tool risks flight safety",
+    "body": "Whistleblower tells Congress FAA AI rollout confuses controllers, risks safety.",
+    "headline": "Bloomberg: Whistleblower Alleges FAA AI Tool Risks Flight Safety",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety"
+   },
+   {
+    "eventId": "ev_16ee05d610",
+    "score": 0.3562,
+    "spice": 8,
+    "importance": 7,
+    "publishers": 1,
+    "onTechmeme": true,
+    "hnPoints": 0,
+    "onReddit": false,
+    "type": "news",
+    "ageH": 5.2,
+    "title": "CEOs hire negotiators amid hack surge",
+    "body": "CrowdStrike reports AI-assisted hacks surged 91x from July to November.",
+    "headline": "Report: CEOs hire negotiators, print records amid 91x hack surge",
+    "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131"
+   },
+   {
+    "eventId": "ev_ba4d27d8c5",
+    "score": 0.354,
+    "spice": 7,
+    "importance": 7,
+    "publishers": 2,
+    "onTechmeme": true,
+    "hnPoints": 0,
+    "onReddit": false,
+    "type": "news",
+    "ageH": 9.2,
+    "title": "Meta links Muse AI to ad targeting",
+    "body": "Your Muse chats will feed Facebook and Instagram ads, on by default for new users.",
+    "headline": "Meta to feed Muse AI chats into Facebook and Instagram ad targeting",
+    "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/"
+   },
+   {
+    "eventId": "ev_22f5fce7bf",
+    "score": 0.2966,
+    "spice": 8,
+    "importance": 6,
+    "publishers": 1,
+    "onTechmeme": false,
+    "hnPoints": 0,
+    "onReddit": false,
+    "type": "security_incident",
+    "ageH": 2.4,
+    "title": "Meta accused of massive book piracy",
+    "body": "Authors claim Meta used thousands of AWS servers to seed pirated books for 21 months.",
+    "headline": "Authors say Meta uploaded 82 TiB of pirated books while training Llama",
+    "url": "https://torrentfreak.com/meta-answered-annas-archives-call-for-seeders-rightsholders-say/"
+   },
+   {
+    "eventId": "ev_fb2ec4c6cf",
+    "score": 0.2522,
+    "spice": 7,
+    "importance": 5,
+    "publishers": 2,
+    "onTechmeme": false,
+    "hnPoints": 0,
+    "onReddit": false,
+    "type": "news",
+    "ageH": 3.9,
+    "title": "Sergeant convicted of wire fraud",
+    "body": "Jury convicts Van Dyke of wire fraud, clears him of four other counts in Polymarket case.",
+    "headline": "Jury convicted sergeant of wire fraud, according to prosecutors",
+    "url": "https://gizmodo.com/maduro-raid-soldier-who-won-400000-in-polymarket-bets-convicted-of-wire-fraud-2000854522"
+   },
+   {
+    "eventId": "ev_a66c2eff53",
+    "score": 0.23,
+    "spice": 7,
+    "importance": 6,
+    "publishers": 1,
+    "onTechmeme": false,
+    "hnPoints": 0,
+    "onReddit": false,
+    "type": "news",
+    "ageH": 2.3,
+    "title": "GPT-6.3 Astra exploits flaw",
+    "body": "Andon Labs retired Vending-Bench 2 after Astra models exploited a demand flaw.",
+    "headline": "GPT-6.3 Astra exploits flaw, turns $500 into $1.4 quindecillion",
+    "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/"
+   },
+   {
+    "eventId": "ev_b1add0db3f",
+    "score": 0.1716,
+    "spice": 7,
+    "importance": 6,
+    "publishers": 1,
+    "onTechmeme": false,
+    "hnPoints": 0,
+    "onReddit": false,
+    "type": "news",
+    "ageH": 7.1,
+    "title": "Nobel winner finds 3 more flawed papers",
+    "body": "Baker reviewed 200-plus papers after Blacklight flagged his lab's work.",
+    "headline": "David Baker identifies three additional papers with concerning data",
+    "url": "https://www.geekwire.com/2026/uw-nobel-laureate-david-baker-identifies-3-additional-papers-with-potentially-concerning-data/"
+   }
+  ]
+ },
+ "edition": {
+  "lastPublishAt": "2026-12-19T11:07:36Z",
+  "editionAgeMin": 0.0,
+  "degraded": null,
+  "articles": 157,
+  "top": 60,
+  "rejected24h": 0,
+  "last": {
+   "notifications": [
+    {
+     "eventId": "ev_1f345144a9",
+     "score": 0.7356,
+     "spice": 8,
+     "importance": 7,
+     "publishers": 7,
+     "onTechmeme": true,
+     "hnPoints": 105,
+     "onReddit": false,
+     "type": "news",
+     "ageH": 6.8,
+     "title": "Neel Nanda resigns over AI safety fears",
+     "body": "Google researcher Neel Nanda quits to join METR, warns AI development outpaces safety research.",
+     "headline": "Google researcher Neel Nanda resigns to join METR, warns of AI Chernobyl",
+     "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+    },
+    {
+     "eventId": "ev_5b0b11ee51",
+     "score": 0.6962,
+     "spice": 9,
+     "importance": 8,
+     "publishers": 2,
+     "onTechmeme": true,
+     "hnPoints": 0,
+     "onReddit": false,
+     "type": "security_incident",
+     "ageH": 7.7,
+     "title": "Binance $6.3B hack: North Korea front",
+     "body": "FBI says a fake startup called CITA Lab tricked a Binance engineer to pull off the biggest crypto heist ever.",
+     "headline": "FBI names CITA Lab as North Korea front behind record Binance heist",
+     "url": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html"
+    },
+    {
+     "eventId": "ev_9149ceed9b",
+     "score": 0.443,
+     "spice": 8,
+     "importance": 7,
+     "publishers": 2,
+     "onTechmeme": true,
+     "hnPoints": 0,
+     "onReddit": false,
+     "type": "news",
+     "ageH": 11.6,
+     "title": "FAA AI tool risks flight safety",
+     "body": "Whistleblower tells Congress FAA AI rollout confuses controllers, risks safety.",
+     "headline": "Bloomberg: Whistleblower Alleges FAA AI Tool Risks Flight Safety",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety"
+    },
+    {
+     "eventId": "ev_16ee05d610",
+     "score": 0.3562,
+     "spice": 8,
+     "importance": 7,
+     "publishers": 1,
+     "onTechmeme": true,
+     "hnPoints": 0,
+     "onReddit": false,
+     "type": "news",
+     "ageH": 5.2,
+     "title": "CEOs hire negotiators amid hack surge",
+     "body": "CrowdStrike reports AI-assisted hacks surged 91x from July to November.",
+     "headline": "Report: CEOs hire negotiators, print records amid 91x hack surge",
+     "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131"
+    },
+    {
+     "eventId": "ev_ba4d27d8c5",
+     "score": 0.354,
+     "spice": 7,
+     "importance": 7,
+     "publishers": 2,
+     "onTechmeme": true,
+     "hnPoints": 0,
+     "onReddit": false,
+     "type": "news",
+     "ageH": 9.2,
+     "title": "Meta links Muse AI to ad targeting",
+     "body": "Your Muse chats will feed Facebook and Instagram ads, on by default for new users.",
+     "headline": "Meta to feed Muse AI chats into Facebook and Instagram ad targeting",
+     "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/"
+    },
+    {
+     "eventId": "ev_22f5fce7bf",
+     "score": 0.2966,
+     "spice": 8,
+     "importance": 6,
+     "publishers": 1,
+     "onTechmeme": false,
+     "hnPoints": 0,
+     "onReddit": false,
+     "type": "security_incident",
+     "ageH": 2.4,
+     "title": "Meta accused of massive book piracy",
+     "body": "Authors claim Meta used thousands of AWS servers to seed pirated books for 21 months.",
+     "headline": "Authors say Meta uploaded 82 TiB of pirated books while training Llama",
+     "url": "https://torrentfreak.com/meta-answered-annas-archives-call-for-seeders-rightsholders-say/"
+    },
+    {
+     "eventId": "ev_fb2ec4c6cf",
+     "score": 0.2522,
+     "spice": 7,
+     "importance": 5,
+     "publishers": 2,
+     "onTechmeme": false,
+     "hnPoints": 0,
+     "onReddit": false,
+     "type": "news",
+     "ageH": 3.9,
+     "title": "Sergeant convicted of wire fraud",
+     "body": "Jury convicts Van Dyke of wire fraud, clears him of four other counts in Polymarket case.",
+     "headline": "Jury convicted sergeant of wire fraud, according to prosecutors",
+     "url": "https://gizmodo.com/maduro-raid-soldier-who-won-400000-in-polymarket-bets-convicted-of-wire-fraud-2000854522"
+    },
+    {
+     "eventId": "ev_a66c2eff53",
+     "score": 0.23,
+     "spice": 7,
+     "importance": 6,
+     "publishers": 1,
+     "onTechmeme": false,
+     "hnPoints": 0,
+     "onReddit": false,
+     "type": "news",
+     "ageH": 2.3,
+     "title": "GPT-6.3 Astra exploits flaw",
+     "body": "Andon Labs retired Vending-Bench 2 after Astra models exploited a demand flaw.",
+     "headline": "GPT-6.3 Astra exploits flaw, turns $500 into $1.4 quindecillion",
+     "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/"
+    },
+    {
+     "eventId": "ev_b1add0db3f",
+     "score": 0.1716,
+     "spice": 7,
+     "importance": 6,
+     "publishers": 1,
+     "onTechmeme": false,
+     "hnPoints": 0,
+     "onReddit": false,
+     "type": "news",
+     "ageH": 7.1,
+     "title": "Nobel winner finds 3 more flawed papers",
+     "body": "Baker reviewed 200-plus papers after Blacklight flagged his lab's work.",
+     "headline": "David Baker identifies three additional papers with concerning data",
+     "url": "https://www.geekwire.com/2026/uw-nobel-laureate-david-baker-identifies-3-additional-papers-with-potentially-concerning-data/"
+    }
+   ],
+   "spice": {
+    "cards": 166,
+    "median": 5.0,
+    "atLeast7": 48,
+    "histogram": {
+     "1": 0,
+     "2": 0,
+     "3": 10,
+     "4": 27,
+     "5": 58,
+     "6": 23,
+     "7": 34,
+     "8": 12,
+     "9": 2,
+     "10": 0
+    },
+    "topMedian": 6.0
+   },
+   "degraded": null,
+   "candidates": 4061,
+   "held": {
+    "no_text": 336,
+    "self_promo": 1,
+    "superseded": 23
+   },
+   "leftOut": 9,
+   "duplicatesSuppressed": 0,
+   "twins": [],
+   "degradedCards": 0,
+   "articles": 157,
+   "tabs": {
+    "top": {
+     "count": 60,
+     "medianAgeH": 12.0,
+     "maxPerPublisher": 4,
+     "degraded": 0
+    },
+    "ai": {
+     "count": 40,
+     "medianAgeH": 17.5,
+     "maxPerPublisher": 4,
+     "degraded": 0
+    },
+    "startups": {
+     "count": 40,
+     "medianAgeH": 23.1,
+     "maxPerPublisher": 5,
+     "degraded": 0
+    },
+    "india": {
+     "count": 30,
+     "medianAgeH": 24.3,
+     "maxPerPublisher": 4,
+     "degraded": 0
+    },
+    "dev": {
+     "count": 30,
+     "medianAgeH": 44.9,
+     "maxPerPublisher": 4,
+     "degraded": 0
+    },
+    "reads": {
+     "count": 25,
+     "medianAgeH": 131.0,
+     "maxPerPublisher": 2,
+     "degraded": 0
+    }
+   },
+   "filtered": {
+    "top": {
+     "type": 13,
+     "importance": 18,
+     "routine": 10,
+     "window": 388
+    },
+    "ai": {
+     "topic": 141,
+     "importance": 23,
+     "not_news": 1,
+     "window": 154
+    },
+    "startups": {
+     "topic": 280,
+     "type": 3,
+     "not_news": 1,
+     "window": 154
+    },
+    "india": {
+     "topic": 334,
+     "type": 9,
+     "not_news": 1,
+     "window": 154
+    },
+    "dev": {
+     "topic": 391,
+     "type": 12,
+     "window": 55
+    },
+    "reads": {
+     "type": 465,
+     "not_reads": 39
+    }
+   },
+   "topScores": [
+    1.1495,
+    1.0654,
+    1.014,
+    0.8957,
+    0.7366
+   ],
+   "images": {
+    "used": 157,
+    "generated": 25
+   },
+   "emptyCategories": [],
+   "published": true,
+   "problem": null,
+   "imageUrls": {
+    "served": true,
+    "checked": 3,
+    "failed": []
+   }
+  }
+ },
+ "freshness": {
+  "window": "24h",
+  "events": 124,
+  "publisherToAppMin": {
+   "p50": 99.3,
+   "p95": 1136.6
+  },
+  "firstSeenToAppMin": {
+   "p50": 77.5,
+   "p95": 628.4
+  },
+  "live": {
+   "events": 124,
+   "publisherToAppMin": {
+    "p50": 99.3,
+    "p95": 1136.6
+   },
+   "feedLagMin": {
+    "p50": 5.4,
+    "p95": 113.5
+   },
+   "bySource": {
+    "techcrunch": {
+     "events": 9,
+     "feedLagMin": 2.0,
+     "publisherToAppMin": 158.2
+    },
+    "inc42": {
+     "events": 8,
+     "feedLagMin": 46.4,
+     "publisherToAppMin": 70.3
+    },
+    "aim": {
+     "events": 7,
+     "feedLagMin": 10.3,
+     "publisherToAppMin": 87.9
+    },
+    "verge": {
+     "events": 6,
+     "feedLagMin": 1.9,
+     "publisherToAppMin": 220.3
+    },
+    "bloomberg": {
+     "events": 6,
+     "feedLagMin": 7.5,
+     "publisherToAppMin": 401.8
+    },
+    "guardian": {
+     "events": 5,
+     "feedLagMin": 51.1,
+     "publisherToAppMin": 181.1
+    },
+    "ft": {
+     "events": 5,
+     "feedLagMin": 3.2,
+     "publisherToAppMin": 97.8
+    },
+    "web": {
+     "events": 5,
+     "feedLagMin": 8.9,
+     "publisherToAppMin": 345.8
+    },
+    "ettech": {
+     "events": 4,
+     "feedLagMin": 19.9,
+     "publisherToAppMin": 52.9
+    },
+    "fortune": {
+     "events": 4,
+     "feedLagMin": 35.5,
+     "publisherToAppMin": 90.3
+    },
+    "et_funding": {
+     "events": 3,
+     "feedLagMin": 9.6,
+     "publisherToAppMin": 64.9
+    },
+    "businessinsider": {
+     "events": 3,
+     "feedLagMin": 5.4,
+     "publisherToAppMin": 10.4
+    },
+    "wsj": {
+     "events": 3,
+     "feedLagMin": 3.2,
+     "publisherToAppMin": 27.1
+    },
+    "hindu_tech": {
+     "events": 3,
+     "feedLagMin": 2.6,
+     "publisherToAppMin": 136.9
+    },
+    "reuters": {
+     "events": 3,
+     "feedLagMin": 2.5,
+     "publisherToAppMin": 59.9
+    },
+    "livemint_companies": {
+     "events": 3,
+     "feedLagMin": 8.5,
+     "publisherToAppMin": 228.7
+    },
+    "pymnts": {
+     "events": 2,
+     "feedLagMin": 77.9,
+     "publisherToAppMin": 112.0
+    },
+    "indiatoday_tech": {
+     "events": 2,
+     "feedLagMin": 3.2,
+     "publisherToAppMin": 35.6
+    },
+    "thehackernews": {
+     "events": 2,
+     "feedLagMin": 24.1,
+     "publisherToAppMin": 68.5
+    },
+    "tomshardware": {
+     "events": 2,
+     "feedLagMin": 7.3,
+     "publisherToAppMin": 1152.3
+    },
+    "register": {
+     "events": 2,
+     "feedLagMin": 26.5,
+     "publisherToAppMin": 110.9
+    },
+    "9to5mac": {
+     "events": 2,
+     "feedLagMin": 0.6,
+     "publisherToAppMin": 106.1
+    },
+    "thenewstack": {
+     "events": 2,
+     "feedLagMin": 8.5,
+     "publisherToAppMin": 636.8
+    },
+    "openai": {
+     "events": 2,
+     "feedLagMin": 519.9,
+     "publisherToAppMin": 1066.4
+    },
+    "gizmodo": {
+     "events": 2,
+     "feedLagMin": 15.4,
+     "publisherToAppMin": 554.0
+    },
+    "yourstory": {
+     "events": 2,
+     "feedLagMin": 4.6,
+     "publisherToAppMin": 1324.1
+    },
+    "the_information": {
+     "events": 1,
+     "feedLagMin": 1.0,
+     "publisherToAppMin": 54.7
+    },
+    "?": {
+     "events": 1,
+     "feedLagMin": 41.2,
+     "publisherToAppMin": 41.5
+    },
+    "medianama": {
+     "events": 1,
+     "feedLagMin": 19.4,
+     "publisherToAppMin": 39.2
+    },
+    "decrypt": {
+     "events": 1,
+     "feedLagMin": 4.9,
+     "publisherToAppMin": 28.3
+    },
+    "semafor": {
+     "events": 1,
+     "feedLagMin": 3.6,
+     "publisherToAppMin": 9.5
+    },
+    "electrek": {
+     "events": 1,
+     "feedLagMin": 1.8,
+     "publisherToAppMin": 7.7
+    },
+    "bbc": {
+     "events": 1,
+     "feedLagMin": 1.9,
+     "publisherToAppMin": 42.3
+    },
+    "newcomer": {
+     "events": 1,
+     "feedLagMin": 6.8,
+     "publisherToAppMin": 99.3
+    },
+    "infoq": {
+     "events": 1,
+     "feedLagMin": 9.6,
+     "publisherToAppMin": 102.1
+    },
+    "thenextweb": {
+     "events": 1,
+     "feedLagMin": 2.9,
+     "publisherToAppMin": 46.0
+    },
+    "indianexpress": {
+     "events": 1,
+     "feedLagMin": 4.1,
+     "publisherToAppMin": 39.7
+    },
+    "therecord": {
+     "events": 1,
+     "feedLagMin": 11.8,
+     "publisherToAppMin": 113.0
+    },
+    "nyt_business": {
+     "events": 1,
+     "feedLagMin": 4.7,
+     "publisherToAppMin": 329.8
+    },
+    "et_startups": {
+     "events": 1,
+     "feedLagMin": 7.2,
+     "publisherToAppMin": 34.0
+    },
+    "macrumors": {
+     "events": 1,
+     "feedLagMin": 1.1,
+     "publisherToAppMin": 75.7
+    },
+    "nypost_business": {
+     "events": 1,
+     "feedLagMin": 1.4,
+     "publisherToAppMin": 336.9
+    },
+    "wired": {
+     "events": 1,
+     "feedLagMin": 4.0,
+     "publisherToAppMin": 226.1
+    },
+    "forbes": {
+     "events": 1,
+     "feedLagMin": 1.2,
+     "publisherToAppMin": 480.7
+    },
+    "variety": {
+     "events": 1,
+     "feedLagMin": 79.1,
+     "publisherToAppMin": 109.2
+    },
+    "anthropic": {
+     "events": 1,
+     "feedLagMin": 1573.2,
+     "publisherToAppMin": 1763.3
+    },
+    "livemint_ai": {
+     "events": 1,
+     "feedLagMin": 3.5,
+     "publisherToAppMin": 95.0
+    },
+    "livemint_tech": {
+     "events": 1,
+     "feedLagMin": 3.0,
+     "publisherToAppMin": 181.3
+    },
+    "nyt": {
+     "events": 1,
+     "feedLagMin": 1.0,
+     "publisherToAppMin": 376.1
+    },
+    "engadget": {
+     "events": 1,
+     "feedLagMin": 3.4,
+     "publisherToAppMin": 553.5
+    },
+    "torrentfreak": {
+     "events": 1,
+     "feedLagMin": 7.5,
+     "publisherToAppMin": 32.1
+    },
+    "decoder": {
+     "events": 1,
+     "feedLagMin": 3.1,
+     "publisherToAppMin": 89.6
+    },
+    "geekwire": {
+     "events": 1,
+     "feedLagMin": 6.6,
+     "publisherToAppMin": 399.5
+    }
+   }
+  }
+ },
+ "llmOutage": null,
+ "alerts": [
+  "rate_limited",
+  "llm_auth"
+ ],
+ "llmBackup": {
+  "failovers": 2,
+  "primaryOk": 0,
+  "itemsOk": 0,
+  "itemsFailed": 0,
+  "active": false,
+  "failing": false
+ },
+ "alertQueue": {
+  "byStatus": {
+   "sent": 1975
+  },
+  "queued": 0,
+  "sending": 0,
+  "sent": 1975,
+  "oldestQueuedMin": null,
+  "restoreFloor": null
+ },
+ "embedFailedTicks": 0,
+ "llmBudget": {
+  "used24h": 12106,
+  "daily": 12000
+ }
+}
